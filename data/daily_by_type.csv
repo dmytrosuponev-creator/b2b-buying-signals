@@ -65,123 +65,165 @@ date,signal_type,signals,decision_makers
 2026-11-02,Local business,203,223
 2026-11-02,Social and LinkedIn intent,70,17
 2026-11-02,Tech and product intent,96,21
-2026-11-03,Funding and company news,568,75
-2026-11-03,Hiring,756,162
-2026-11-03,Leadership changes,156,52
-2026-11-03,Local business,229,258
-2026-11-03,Social and LinkedIn intent,128,39
-2026-11-03,Tech and product intent,96,13
-2026-11-04,Funding and company news,618,106
-2026-11-04,Hiring,848,203
-2026-11-04,Leadership changes,104,52
+2026-11-03,Funding and company news,519,67
+2026-11-03,Hiring,627,121
+2026-11-03,Leadership changes,98,46
+2026-11-03,Local business,221,250
+2026-11-03,Social and LinkedIn intent,106,29
+2026-11-03,Tech and product intent,90,9
+2026-11-04,Funding and company news,552,84
+2026-11-04,Hiring,732,141
+2026-11-04,Leadership changes,87,49
 2026-11-04,Local business,156,179
-2026-11-04,Social and LinkedIn intent,115,27
-2026-11-04,Tech and product intent,193,19
-2026-11-05,Funding and company news,519,80
-2026-11-05,Hiring,636,206
-2026-11-05,Leadership changes,187,67
-2026-11-05,Local business,411,428
-2026-11-05,Social and LinkedIn intent,135,28
-2026-11-05,Tech and product intent,76,9
-2026-11-06,Funding and company news,634,73
-2026-11-06,Hiring,932,271
-2026-11-06,Leadership changes,146,66
+2026-11-04,Social and LinkedIn intent,107,26
+2026-11-04,Tech and product intent,181,11
+2026-11-05,Funding and company news,478,75
+2026-11-05,Hiring,569,189
+2026-11-05,Leadership changes,105,52
+2026-11-05,Local business,410,427
+2026-11-05,Social and LinkedIn intent,90,9
+2026-11-05,Tech and product intent,75,5
+2026-11-06,Funding and company news,583,56
+2026-11-06,Hiring,801,248
+2026-11-06,Leadership changes,120,63
 2026-11-06,Local business,225,238
-2026-11-06,Social and LinkedIn intent,63,25
-2026-11-06,Tech and product intent,37,9
-2026-11-07,Funding and company news,324,54
-2026-11-07,Hiring,708,148
-2026-11-07,Leadership changes,331,307
+2026-11-06,Social and LinkedIn intent,47,21
+2026-11-06,Tech and product intent,14,5
+2026-11-07,Funding and company news,304,50
+2026-11-07,Hiring,666,134
+2026-11-07,Leadership changes,309,303
 2026-11-07,Local business,142,115
-2026-11-07,Social and LinkedIn intent,80,25
-2026-11-07,Tech and product intent,30,13
-2026-11-08,Funding and company news,204,24
-2026-11-08,Hiring,525,136
-2026-11-08,Leadership changes,71,57
+2026-11-07,Social and LinkedIn intent,60,24
+2026-11-07,Tech and product intent,26,13
+2026-11-08,Funding and company news,186,22
+2026-11-08,Hiring,486,118
+2026-11-08,Leadership changes,51,56
 2026-11-08,Local business,113,100
-2026-11-08,Social and LinkedIn intent,68,13
-2026-11-08,Tech and product intent,16,11
-2026-11-09,Funding and company news,504,86
-2026-11-09,Hiring,760,200
-2026-11-09,Leadership changes,425,441
+2026-11-08,Social and LinkedIn intent,58,12
+2026-11-08,Tech and product intent,6,11
+2026-11-09,Funding and company news,466,76
+2026-11-09,Hiring,739,191
+2026-11-09,Leadership changes,406,438
 2026-11-09,Local business,168,218
-2026-11-09,Social and LinkedIn intent,64,18
-2026-11-09,Tech and product intent,304,13
-2026-11-10,Funding and company news,821,89
-2026-11-10,Hiring,1190,319
-2026-11-10,Leadership changes,535,376
+2026-11-09,Social and LinkedIn intent,52,14
+2026-11-09,Tech and product intent,298,9
+2026-11-10,Funding and company news,746,83
+2026-11-10,Hiring,1178,316
+2026-11-10,Leadership changes,533,375
 2026-11-10,Local business,216,5526
-2026-11-10,Social and LinkedIn intent,79,13
-2026-11-10,Tech and product intent,208,21
-2026-11-11,Funding and company news,614,67
-2026-11-11,Hiring,1011,278
-2026-11-11,Leadership changes,333,254
+2026-11-10,Social and LinkedIn intent,76,12
+2026-11-10,Tech and product intent,197,21
+2026-11-11,Funding and company news,569,63
+2026-11-11,Hiring,1004,277
+2026-11-11,Leadership changes,332,253
 2026-11-11,Local business,141,997
-2026-11-11,Social and LinkedIn intent,179,70
-2026-11-11,Tech and product intent,158,18
-2026-11-12,Funding and company news,576,87
-2026-11-12,Hiring,882,273
+2026-11-11,Social and LinkedIn intent,177,67
+2026-11-11,Tech and product intent,155,18
+2026-11-12,Funding and company news,520,84
+2026-11-12,Hiring,879,273
 2026-11-12,Leadership changes,224,155
 2026-11-12,Local business,211,259
-2026-11-12,Social and LinkedIn intent,127,52
-2026-11-12,Tech and product intent,57,26
-2026-11-13,Funding and company news,619,98
-2026-11-13,Hiring,1109,282
-2026-11-13,Leadership changes,329,216
+2026-11-12,Social and LinkedIn intent,112,45
+2026-11-12,Tech and product intent,55,26
+2026-11-13,Funding and company news,598,96
+2026-11-13,Hiring,1102,282
+2026-11-13,Leadership changes,328,215
 2026-11-13,Local business,209,290
-2026-11-13,Social and LinkedIn intent,85,16
-2026-11-13,Tech and product intent,261,44
-2026-11-14,Funding and company news,426,54
-2026-11-14,Hiring,959,260
+2026-11-13,Social and LinkedIn intent,74,15
+2026-11-13,Tech and product intent,253,43
+2026-11-14,Funding and company news,423,51
+2026-11-14,Hiring,951,260
 2026-11-14,Leadership changes,356,309
 2026-11-14,Local business,146,191
-2026-11-14,Social and LinkedIn intent,93,21
-2026-11-14,Tech and product intent,49,40
-2026-11-15,Funding and company news,297,49
-2026-11-15,Hiring,964,308
+2026-11-14,Social and LinkedIn intent,91,21
+2026-11-14,Tech and product intent,40,38
+2026-11-15,Funding and company news,295,46
+2026-11-15,Hiring,956,308
 2026-11-15,Leadership changes,325,284
 2026-11-15,Local business,270,459
 2026-11-15,Social and LinkedIn intent,56,7
-2026-11-15,Tech and product intent,180,39
-2026-11-16,Funding and company news,626,116
-2026-11-16,Hiring,1202,381
+2026-11-15,Tech and product intent,177,39
+2026-11-16,Funding and company news,622,112
+2026-11-16,Hiring,1190,381
 2026-11-16,Leadership changes,387,297
 2026-11-16,Local business,338,498
 2026-11-16,Social and LinkedIn intent,72,8
-2026-11-16,Tech and product intent,347,20
-2026-11-17,Funding and company news,763,112
-2026-11-17,Hiring,1115,369
-2026-11-17,Leadership changes,359,268
+2026-11-16,Tech and product intent,341,18
+2026-11-17,Funding and company news,759,111
+2026-11-17,Hiring,1109,369
+2026-11-17,Leadership changes,359,267
 2026-11-17,Local business,224,332
-2026-11-17,Social and LinkedIn intent,104,34
+2026-11-17,Social and LinkedIn intent,103,34
 2026-11-17,Tech and product intent,175,34
-2026-11-18,Funding and company news,968,139
-2026-11-18,Hiring,1248,318
+2026-11-18,Funding and company news,963,134
+2026-11-18,Hiring,1244,317
 2026-11-18,Leadership changes,354,252
 2026-11-18,Local business,222,332
-2026-11-18,Social and LinkedIn intent,153,49
-2026-11-18,Tech and product intent,68,32
+2026-11-18,Social and LinkedIn intent,134,44
+2026-11-18,Tech and product intent,55,31
 2026-11-19,Funding and company news,1042,130
-2026-11-19,Hiring,1187,382
-2026-11-19,Leadership changes,331,288
+2026-11-19,Hiring,1185,382
+2026-11-19,Leadership changes,329,285
 2026-11-19,Local business,328,456
-2026-11-19,Social and LinkedIn intent,110,30
-2026-11-19,Tech and product intent,416,18
-2026-11-20,Funding and company news,864,118
-2026-11-20,Hiring,1180,409
-2026-11-20,Leadership changes,350,301
+2026-11-19,Social and LinkedIn intent,107,30
+2026-11-19,Tech and product intent,414,18
+2026-11-20,Funding and company news,790,115
+2026-11-20,Hiring,1172,409
+2026-11-20,Leadership changes,349,301
 2026-11-20,Local business,277,367
 2026-11-20,Social and LinkedIn intent,113,29
-2026-11-20,Tech and product intent,173,16
-2026-11-21,Funding and company news,698,104
-2026-11-21,Hiring,996,372
-2026-11-21,Leadership changes,182,188
+2026-11-20,Tech and product intent,172,16
+2026-11-21,Funding and company news,609,102
+2026-11-21,Hiring,991,370
+2026-11-21,Leadership changes,182,187
 2026-11-21,Local business,442,564
-2026-11-21,Social and LinkedIn intent,123,63
+2026-11-21,Social and LinkedIn intent,120,58
 2026-11-21,Tech and product intent,172,10
-2026-11-22,Funding and company news,574,65
-2026-11-22,Hiring,941,375
+2026-11-22,Funding and company news,534,63
+2026-11-22,Hiring,928,375
 2026-11-22,Leadership changes,180,154
 2026-11-22,Local business,508,634
 2026-11-22,Social and LinkedIn intent,122,40
-2026-11-22,Tech and product intent,177,3
+2026-11-22,Tech and product intent,176,3
+2026-11-23,Funding and company news,881,165
+2026-11-23,Hiring,1231,407
+2026-11-23,Leadership changes,488,497
+2026-11-23,Local business,371,502
+2026-11-23,Social and LinkedIn intent,74,10
+2026-11-23,Tech and product intent,850,8
+2026-11-24,Funding and company news,891,114
+2026-11-24,Hiring,1352,396
+2026-11-24,Leadership changes,585,414
+2026-11-24,Local business,245,323
+2026-11-24,Social and LinkedIn intent,183,52
+2026-11-24,Tech and product intent,532,14
+2026-11-25,Funding and company news,808,131
+2026-11-25,Hiring,1257,194
+2026-11-25,Leadership changes,430,226
+2026-11-25,Local business,393,469
+2026-11-25,Social and LinkedIn intent,251,57
+2026-11-25,Tech and product intent,133,13
+2026-11-26,Funding and company news,806,159
+2026-11-26,Hiring,1736,429
+2026-11-26,Leadership changes,363,342
+2026-11-26,Local business,397,510
+2026-11-26,Social and LinkedIn intent,166,43
+2026-11-26,Tech and product intent,24,5
+2026-11-27,Funding and company news,640,104
+2026-11-27,Hiring,1092,303
+2026-11-27,Leadership changes,313,312
+2026-11-27,Local business,215,252
+2026-11-27,Social and LinkedIn intent,175,29
+2026-11-27,Tech and product intent,31,7
+2026-11-28,Funding and company news,489,98
+2026-11-28,Hiring,1059,291
+2026-11-28,Leadership changes,349,226
+2026-11-28,Local business,153,219
+2026-11-28,Social and LinkedIn intent,260,73
+2026-11-28,Tech and product intent,25,8
+2026-11-29,Funding and company news,371,60
+2026-11-29,Hiring,972,319
+2026-11-29,Leadership changes,304,148
+2026-11-29,Local business,135,174
+2026-11-29,Social and LinkedIn intent,156,28
+2026-11-29,Tech and product intent,47,8
