@@ -5,27 +5,27 @@ companies, no contact data.
 
 Live report with charts: **[https://vendo-ai.com/b2b-buying-signals-report/](https://vendo-ai.com/b2b-buying-signals-report/)**
 
-## Latest window: November 3, 2026 to November 29, 2026
+## Latest window: November 10, 2026 to December 6, 2026
 
 | Signal type | Signals | Decision-makers |
 |---|---:|---:|
-| Hiring | 27,208 | 7,800 |
-| Funding and company news | 16,444 | 2,451 |
-| Leadership changes | 8,246 | 6,506 |
-| Local business | 6,876 | 14,881 |
-| Tech and product intent | 4,714 | 441 |
-| Social and LinkedIn intent | 3,142 | 837 |
-| **All types** | **66,630** | **32,916** |
+| Hiring | 30,047 | 8,565 |
+| Local business | 21,017 | 39,219 |
+| Funding and company news | 18,703 | 2,941 |
+| Leadership changes | 9,282 | 7,106 |
+| Tech and product intent | 5,013 | 530 |
+| Social and LinkedIn intent | 4,013 | 1,006 |
+| **All types** | **88,075** | **59,367** |
 
-About 17,274 signals in an average week.
+About 22,834 signals in an average week.
 
 ## Files
 
 | File | Rows | Columns |
 |---|---:|---|
-| `data/daily_by_type.csv` | 228 | date, signal_type, signals, decision_makers |
+| `data/daily_by_type.csv` | 270 | date, signal_type, signals, decision_makers |
 
-Coverage so far: 2026-10-23 to 2026-11-29. The files grow every week; older days are kept.
+Coverage so far: 2026-10-23 to 2026-12-06. The files grow every week; older days are kept.
 
 ## Methodology
 
@@ -39,6 +39,6 @@ of what is visible, not a census. Today is never included until the day is compl
 
 Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please cite as:
 
-> Vendo AI, B2B Buying Signals Report, November 2026. https://vendo-ai.com/b2b-buying-signals-report/
+> Vendo AI, B2B Buying Signals Report, December 2026. https://vendo-ai.com/b2b-buying-signals-report/
 
 Questions: info@vendo-ai.com
